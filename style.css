@@ -1,0 +1,36 @@
+h1, h2{
+    text-align: center;
+    margin: 5px auto;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin: 11px auto;
+    gap: 15px;
+}
+
+.btn{
+    width: 20%;
+    padding: 10px;
+    margin: auto;
+    background-color: gray;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.submitP{
+    color: green;
+    text-align: center;
+}
+
+.content{
+    margin: 30px auto;
+    width: 30%;
+}
+
+
+table,th,td{
+    border: 2px solid black;
+}
