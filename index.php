@@ -228,7 +228,7 @@
           transition-all duration-300 group-hover:w-full"></span>
       </li>
 
-      <li class="group relative cursor-pointer">
+      <!-- <li class="group relative cursor-pointer">
         <a href="#">
           <span class="text-white transition-all duration-300
           group-hover:bg-gradient-to-r group-hover:from-neon
@@ -240,7 +240,7 @@
         <span class="absolute left-0 bottom-2 w-0 h-[2px]
           bg-gradient-to-r from-transparent via-neon to-transparent
           transition-all duration-300 group-hover:w-full"></span>
-      </li>
+      </li> -->
 
       <li class="group relative cursor-pointer">
         <a href="About.php">
@@ -255,7 +255,7 @@
           bg-gradient-to-r from-transparent via-neon to-transparent
           transition-all duration-300 group-hover:w-full"></span>
       </li>
-      <li class="group relative cursor-pointer">
+      <!-- <li class="group relative cursor-pointer">
   <button onclick="openModal()"
     class="relative px-6 py-2 -top-2 font-semibold text-neon rounded-lg
            text-shadow-neon transition-all duration-300
@@ -270,7 +270,21 @@
                bg-gradient-to-r from-transparent via-neon to-transparent
                transition-all duration-300 group-hover:w-full"></span>
 </li> 
-      
+       -->
+<li class="group relative cursor-pointer">
+  <button onclick="openModal()"
+    class="relative px-6 py-2 -top-2 font-semibold text-cyan-400 rounded-lg
+           text-shadow-neon
+           bg-gradient-to-r from-[#00E5FF]/20 via-[#FFFFFF]/20 to-[#00E5FF]/20
+           shadow-[0_0_20px_rgba(0,229,255,0.6),0_0_20px_rgba(157,77,255,0.8)]
+           transition-all duration-300 hover:shadow-[0_0_25px_rgba(0,229,255,0.8),0_0_50px_rgba(0,229,255,0.6)]
+           hover:scale-105">
+    Schedule a call
+  </button>
+  <span class="absolute left-0 -bottom-1 w-0 h-[2px]
+               bg-gradient-to-r from-transparent via-neon to-transparent
+               transition-all duration-300 group-hover:w-full"></span>
+</li> 
     </ul>
 
 
@@ -315,7 +329,7 @@
 
 
 <!-- HERO -->
-<section class="relative min-h-[100vh] pt-[150px]
+<section class="relative min-h-screen pt-[150px]
   bg-gradient-to-b from-[#020B14] via-[#041C2C] to-[#010308]
   overflow-hidden">
 
@@ -381,7 +395,7 @@
       group-hover:bg-gradient-to-r group-hover:from-cyber
       group-hover:via-white group-hover:to-cyber
       group-hover:bg-clip-text group-hover:text-transparent">
-      View Pricing
+      View Courses
     </span>
   </a>
 </button>
@@ -940,11 +954,11 @@
     
 
 
-<!-- SUBSCRIPTION PLANS -->
+<!--
 <section class="relative py-28 overflow-hidden
   bg-gradient-to-b from-[#020B14] via-[#041C2C] to-[#030014]">
 
-  <!-- Background glow -->
+  
   <div class="absolute inset-0">
     <div class="absolute inset-0
       bg-[radial-gradient(circle_at_30%_25%,rgba(0,229,255,0.28),transparent_55%)]"></div>
@@ -954,14 +968,14 @@
   </div>
 
   
-  <!-- Heading + AI CTA -->
+
 <div class="relative z-10 max-w-6xl mx-auto mb-20
   flex flex-col md:flex-row items-center md:items-start
   justify-between gap-2 px-2">
 
   
 
-  <!-- CENTER : Heading -->
+  
   <div class="md:w-2/3 text-center">
     <h2 class="text-4xl md:text-5xl font-bold text-[#f0f0fA] ml-60">
       Subscription
@@ -976,7 +990,7 @@
     </p>
   </div>
 
-  <!-- LEFT : AI recommend CTA -->
+  
   <div class="md:w-1/3 flex md:justify-start justify-center mt-5">
     <div class="inline-flex items-center gap-3 px-6 py-3
       bg-gradient-to-r from-cyan-500/20 to-purple-500/20
@@ -993,10 +1007,10 @@
 
 
 
-  <!-- Cards -->
+  
   <div class="relative z-10 max-w-6xl mx-auto grid md:grid-cols-3 gap-10 px-6">
 
-    <!-- BASIC -->
+   
     <div class="group relative p-4 rounded-2xl
        h-[420px]
       bg-black/60 border border-cyan-400/20
@@ -1025,7 +1039,7 @@
       </button>
     </div>
 
-    <!-- PRO -->
+  
     <div class="group relative p-8 rounded-2xl
       bg-black/70 border border-purple-400/40
       scale-105 hover:-translate-y-3
@@ -1055,7 +1069,7 @@
       </button>
     </div>
 
-    <!-- ENTERPRISE -->
+    
     <div class="group relative p-4 rounded-2xl
       h-[420px]
       bg-black/60 border border-cyan-400/20
@@ -1086,14 +1100,13 @@
 
   </div>
 
-  <!-- Trust -->
+  
   <p class="relative z-30 text-center font-bold  mt-12 text-[#f0f0fA] bg-gradient-to-r from-[#f0f0fA] via-white to-[#9D4DFF]
         bg-clip-text text-transparent text-2xl">
     Secure, Scalable, and Tailored for Every Business
   </p>
   <p class="text-[#f0f0fA] z-5 ml-[550px] mt-[5px]">Trusted by startups,agencies, and enterprises worldwide</p>
 </section>
-
 
 
 
@@ -1106,18 +1119,13 @@
 
 <div class="absolute bottom-0 left-0 w-full h-[2px] bg-cyan-400/20 blur-md"></div>
 
-
+-->
 
 <!-- COMPACT FOOTER -->
 <footer class="relative overflow-hidden
   bg-[#020B14]
   border-t border-cyan-400/20">
 
-  <!-- Thin Neon Line -->
-  <div class="absolute top-0 left-0 w-full h-[1px]
-    bg-gradient-to-r from-transparent via-cyan-400 to-transparent
-    shadow-[0_0_12px_rgba(0,229,255,0.6)]">
-  </div>
 
   <div class="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row
     items-center justify-between gap-3">
@@ -1167,8 +1175,6 @@
 </footer>
 
 
-
-
 <section class="relative flex items-center justify-center
   bg-gradient-to-b from-[#041C2C] via-[#041C2C] to-[#010308]">
 
@@ -1193,33 +1199,57 @@
       <h2 class="text-2xl font-bold text-cyan-400 mb-6 text-center">
         Schedule a call
       </h2>
+      <p id="formError" class="text-red-400 text-sm text-center hidden"></p>
 
-      <!-- Form -->
-      <!-- Form -->
-      <form action="scheduleacall.php" method="post" class="space-y-4">
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <input type="text" placeholder="First Name" name="firstname" id="firstname" class="input-style">
-          <input type="text" placeholder="Last Name" name="lastname" id="lastname" class="input-style">
-        </div>
+      
+<form id="contactForm" class="space-y-4">
 
-        <input type="email" placeholder="Email" name="email" id="email" class="input-style">
-        <input type="tel" placeholder="Phone Number" name="phoneno" id="phoneno" class="input-style">
+  <p id="formError" class="text-red-400 text-sm text-center hidden"></p>
+  
 
-        <textarea rows="4" placeholder="Your Requirement" name="requirement" id="requirement"
-          class="input-style resize-none"></textarea>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div>
+      <label for="firstname" class="text-cyan-300 text-xs ml-1">First Name</label>
+      <input type="text" name="firstname" id="firstname" placeholder="Enter first name" class="input-style">
+      <p id="firstnameError" class="text-red-400 text-xs mt-1 hidden"></p>
+    </div>
+    <div>
+      <label for="lastname" class="text-cyan-300 text-xs ml-1">Last Name</label>
+      <input type="text" name="lastname" id="lastname" placeholder="Enter last name" class="input-style">
+      <p id="lastnameError" class="text-red-400 text-xs mt-1 hidden"></p>
+    </div>
+  </div>
 
-        <button type="submit"
-          class="w-full py-2 rounded-lg bg-gradient-to-r from-cyan-400 to-purple-500
-                 text-black font-semibold hover:opacity-90">
-          Submit
-        </button>
+  <div>
+    <label for="email" class="text-cyan-300 text-xs ml-1">Email</label>
+    <input type="email" name="email" id="email" placeholder="Enter email" class="input-style">
+    <p id="emailError" class="text-red-400 text-xs mt-1 hidden"></p>
+  </div>
 
-      </form>
+  <div>
+    <label for="phoneno" class="text-cyan-300 text-xs ml-1">Phone Number</label>
+    <input type="tel" name="phoneno" id="phoneno" placeholder="+91 " class="input-style">
+    <p id="phoneError" class="text-red-400 text-xs mt-1 hidden"></p>
+  </div>
+
+  <div>
+    <label for="requirement" class="text-cyan-300 text-xs ml-1">Your Requirement</label>
+    <textarea rows="4" name="requirement" id="requirement" placeholder="Tell us what you need" class="input-style resize-none"></textarea>
+    <p id="requirementError" class="text-red-400 text-xs mt-1 hidden"></p>
+  </div>
+
+  <button type="submit" class="w-full py-2 rounded-lg bg-gradient-to-r from-cyan-400 to-purple-500 text-black font-semibold hover:opacity-90">
+    Submit
+  </button>
+ <p id="formSuccess" class="text-green-400 text-sm text-center hidden"></p>
+</form>
+
     </div>
   </div>
 
 </section>
+
 
 
 <script>
@@ -1235,6 +1265,63 @@
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") closeModal();
   });
+</script>
+
+<script>
+  document.getElementById("contactForm").addEventListener("submit", async function(e){
+    e.preventDefault();
+    const form = e.target;
+    const formData = new FormData(form);
+
+    const successBox = document.getElementById("formSuccess");
+    const formError = document.getElementById("formError");
+    const emailError = document.getElementById("emailError");
+    const phoneError = document.getElementById("phoneError");
+
+    // clear previous messages
+    emailError.classList.add("hidden");
+    phoneError.classList.add("hidden");
+    successBox.classList.add("hidden");
+    formError.classList.add("hidden");
+
+    try {
+        const response = await fetch("scheduleacall.php", {
+            method: "POST",
+            body: formData
+        });
+
+        const result = await response.json();
+
+        if(result.status === "success"){
+            successBox.textContent = result.message;
+            successBox.classList.remove("hidden");
+            form.reset();
+            return;
+        }
+
+        if(result.status === "field_error"){
+            if(result.field === "email"){
+                emailError.textContent = result.message;
+                emailError.classList.remove("hidden");
+            }
+            if(result.field === "phoneno"){
+                phoneError.textContent = result.message;
+                phoneError.classList.remove("hidden");
+            }
+            return;
+        }
+
+        if(result.status === "error"){
+            formError.textContent = result.message;
+            formError.classList.remove("hidden");
+        }
+
+    } catch(err){
+        console.error("Form submission error:", err);
+        formError.textContent = "Server error. Check console.";
+        formError.classList.remove("hidden");
+    }
+});
 </script>
 
 </body>

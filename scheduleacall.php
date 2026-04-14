@@ -1,73 +1,57 @@
 <?php
-$server   = "localhost";
-$username = "root";
-$password = "";
+header('Content-Type: application/json');
 
-/* DB CONNECTION */
-$conn = mysqli_connect($server, $username, $password, "cyberwolvesai", 3307);
+$conn = mysqli_connect("localhost","root","","cyberwolvesai",3307);
 
 if (!$conn) {
-    die("Database connection failed: " . mysqli_connect_error());
+    echo json_encode(["status"=>"error","message"=>"Database error"]);
+    exit;
 }
 
-/* RUN ONLY ON FORM SUBMIT */
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+$firstname   = trim($_POST['firstname'] ?? '');
+$lastname    = trim($_POST['lastname'] ?? '');
+$email       = trim($_POST['email'] ?? '');
+$phoneno     = trim($_POST['phoneno'] ?? '');
+$requirement = trim($_POST['requirement'] ?? '');
 
-    /* GET & CLEAN DATA */
-    $firstname   = trim($_POST['firstname'] ?? '');
-    $lastname    = trim($_POST['lastname'] ?? '');
-    $email       = trim($_POST['email'] ?? '');
-    $phoneno     = trim($_POST['phoneno'] ?? '');
-    $requirement = trim($_POST['requirement'] ?? '');
-
-    /* VALIDATION */
-    if ($firstname === '' || $lastname === '' || $email === '' || $phoneno === '' || $requirement === '') {
-        die("❌ All fields are required");
-    }
-
-    /* PREPARED STATEMENT (IMPORTANT) */
-    $stmt = mysqli_prepare(
-        $conn,
-        "INSERT INTO contact (firstname, lastname, email, phoneno, requirement, datetime)
-         VALUES (?, ?, ?, ?, ?, CURRENT_TIMESTAMP)"
-    );
-
-    if (!$stmt) {
-        die("Prepare failed: " . mysqli_error($conn));
-    }
-
-    mysqli_stmt_bind_param(
-        $stmt,
-        "sssss",
-        $firstname,
-        $lastname,
-        $email,
-        $phoneno,
-        $requirement
-    );
-
-    if (mysqli_stmt_execute($stmt)) {
-        echo "✅ Record inserted successfully";
-    } else {
-        echo "❌ Insert failed: " . mysqli_stmt_error($stmt);
-    }
-
-    mysqli_stmt_close($stmt);
-    mysqli_close($conn);
+if ($firstname=='' || $lastname=='' || $email=='' || $phoneno=='' || $requirement=='') {
+    echo json_encode(["status"=>"error","message"=>"All fields are required"]);
+    exit;
 }
-?>
 
+$phoneno_clean = preg_replace('/\D/', '', $phoneno);
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cyberwolves AI</title>
-</head>
-<body>
-    <button onclick="window.location.href='index.php';">
-    Go Back to Home
-</button>
-</body>
-</html>
+/* CHECK DUPLICATE EMAIL */
+$checkEmail = mysqli_prepare($conn, "SELECT `Sr-no` FROM contact WHERE email=?");
+mysqli_stmt_bind_param($checkEmail,"s",$email);
+mysqli_stmt_execute($checkEmail);
+mysqli_stmt_store_result($checkEmail);
+
+if(mysqli_stmt_num_rows($checkEmail) > 0){
+    echo json_encode(["status"=>"field_error","field"=>"email","message"=>"Duplicate email id"]);
+    exit;
+}
+
+/* CHECK DUPLICATE PHONE */
+$checkPhone = mysqli_prepare($conn, "SELECT `Sr-no` FROM contact WHERE phoneno=?");
+mysqli_stmt_bind_param($checkPhone,"s",$phoneno_clean);
+mysqli_stmt_execute($checkPhone);
+mysqli_stmt_store_result($checkPhone);
+
+if(mysqli_stmt_num_rows($checkPhone) > 0){
+    echo json_encode(["status"=>"field_error","field"=>"phoneno","message"=>"Duplicate phone number"]);
+    exit;
+}
+
+/* INSERT */
+$stmt = mysqli_prepare($conn,
+    "INSERT INTO contact (firstname, lastname, email, phoneno, requirement, datetime)
+     VALUES (?, ?, ?, ?, ?, CURRENT_TIMESTAMP)"
+);
+mysqli_stmt_bind_param($stmt,"sssss", $firstname, $lastname, $email, $phoneno_clean, $requirement);
+
+if(mysqli_stmt_execute($stmt)){
+    echo json_encode(["status"=>"success","message"=>"Form submitted successfully!"]);
+} else {
+    echo json_encode(["status"=>"error","message"=>"Insert failed"]);
+}

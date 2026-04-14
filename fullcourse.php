@@ -231,7 +231,7 @@
           transition-all duration-300 group-hover:w-full"></span>
       </li>
 
-      <li class="group relative cursor-pointer">
+      <!-- <li class="group relative cursor-pointer">
         <a href="#">
           <span class="text-white transition-all duration-300
           group-hover:bg-gradient-to-r group-hover:from-neon
@@ -243,7 +243,7 @@
         <span class="absolute left-0 bottom-2 w-0 h-[2px]
           bg-gradient-to-r from-transparent via-neon to-transparent
           transition-all duration-300 group-hover:w-full"></span>
-      </li>
+      </li> -->
 
       <li class="group relative cursor-pointer">
         <a href="About.php">
@@ -258,15 +258,15 @@
           bg-gradient-to-r from-transparent via-neon to-transparent
           transition-all duration-300 group-hover:w-full"></span>
       </li>
+
       <li class="group relative cursor-pointer">
   <button onclick="openModal()"
-    class="relative px-6 py-2 -top-2 font-semibold text-neon rounded-lg
-           text-shadow-neon transition-all duration-300
-           hover:scale-105 hover:shadow-[0_0_20px_rgba(157,77,255,0.8)]
-           before:absolute before:-inset-1 before:rounded-lg
-           before:bg-gradient-to-r before:from-neon before:via-white before:to-neon
-           before:opacity-40 before:blur-xl before:scale-0 before:transition-all before:duration-300
-           hover:before:scale-100">
+    class="relative px-6 py-2 -top-2 font-semibold text-cyan-400 rounded-lg
+           text-shadow-neon
+           bg-gradient-to-r from-[#00E5FF]/20 via-[#FFFFFF]/20 to-[#00E5FF]/20
+           shadow-[0_0_20px_rgba(0,229,255,0.6),0_0_20px_rgba(157,77,255,0.8)]
+           transition-all duration-300 hover:shadow-[0_0_25px_rgba(0,229,255,0.8),0_0_50px_rgba(0,229,255,0.6)]
+           hover:scale-105">
     Schedule a call
   </button>
   <span class="absolute left-0 -bottom-1 w-0 h-[2px]
@@ -340,10 +340,10 @@
   </div>
 
   <div class="mt-16 relative overflow-hidden">
-    
+        
         <div class="w-3/4 grid md:grid-cols-2 lg:grid-cols-4 gap-8 mx-auto">
       <!-- CARD 1 -->
-      
+         <a href="course.php" class="block">
            <div class="relative rounded-2xl p-6
         bg-white/5 backdrop-blur-xl
         border border-cyan-400/30
@@ -357,19 +357,22 @@
         </h3>
 
         <p class="mt-3 text-[#f0f0fA] text-sm">
-          Use AI to automate business processes, decision-making systems, and repetitive tasks to improve efficiency and scalability.
+          Use AI to automate business processes, decision-making systems, and repetitive tasks to improve efficiency and scalability. 
+          Empower your organization to scale faster with intelligent automation.
+
         </p>
 
-        <a href="course.php"
-          class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
+        <span class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
         bg-clip-text text-transparent
             hover:underline">
           Explore more →
-        </a>
+       </span>
       </div>
+      </a>
+      
 
       <!-- CARD 2 -->
-      
+         <a href="course.php" class="block">
            <div class="relative rounded-2xl p-6
         bg-white/5 backdrop-blur-xl
         border border-cyan-400/30
@@ -379,23 +382,24 @@
 
         <h3 class="text-2xl font-semibold bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
         bg-clip-text text-transparent">
-          AI-Powered Marketing
+          AI Marketing
         </h3>
 
         <p class="mt-3 text-[#f0f0fA] text-sm">
          Apply AI to customer segmentation, personalized recommendations, campaign optimization, and marketing analytics.
+         Deliver highly personalized experiences that boost engagement and loyalty.
         </p>
 
-        <a href="course.php"
-          class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
+        <span class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
         bg-clip-text text-transparent
             hover:underline">
           Explore more →
-        </a>
+</span>
       </div>
+      </a>
 
         <!-- CARD 3 -->
-      
+        <a href="course.php" class="block">
            <div class="relative rounded-2xl p-6
         bg-white/5 backdrop-blur-xl
         border border-cyan-400/30
@@ -410,18 +414,20 @@
 
         <p class="mt-3 text-[#f0f0fA] text-sm">
          Explore AI applications in medical imaging, disease prediction, diagnostics, and healthcare data analysis.
+         Enhance early detection and improve patient outcomes through intelligent insights.
         </p>
 
-        <a href="course.php"
-          class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
+        <span class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
         bg-clip-text text-transparent
             hover:underline">
           Explore more →
-        </a>
+</span>  
       </div>
+      </a>
 
       <!-- CARD 4 -->
-      
+       
+        <a href="course.php" class="block">
            <div class="relative rounded-2xl p-6
         bg-white/5 backdrop-blur-xl
         border border-cyan-400/30
@@ -436,17 +442,18 @@
 
         <p class="mt-3 text-[#f0f0fA] text-sm">
          Learn how AI detects threats, prevents cyberattacks, analyzes anomalies, and strengthens network security.
+         Protect systems proactively with intelligent, real-time threat monitoring and safeguard sensitive data.
         </p>
 
-        <a href="course.php"
-          class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
+       <span class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
         bg-clip-text text-transparent
             hover:underline">
           Explore more →
-        </a>
+</span>  
       </div>
-     
-
+</a>
+      
+      <a href="course.php" class="block">
       <div class="relative rounded-2xl p-6
   bg-white/5 backdrop-blur-xl
   border border-cyan-400/30
@@ -461,16 +468,18 @@
 
   <p class="mt-3 text-[#f0f0fA] text-sm">
     Learn supervised and unsupervised learning, model training, evaluation, and real-world ML applications.
+    Build intelligent models that solve practical business and technology problems.
   </p>
 
-  <a href="course.php"
-    class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
-  bg-clip-text text-transparent hover:underline">
-    Explore more →
-  </a>
+  <span class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
+        bg-clip-text text-transparent
+            hover:underline">
+          Explore more →
+</span>  
 </div>
+</a>
 
-
+<a href="course.php" class="block">
 <div class="relative rounded-2xl p-6
   bg-white/5 backdrop-blur-xl
   border border-cyan-400/30
@@ -485,16 +494,19 @@
 
   <p class="mt-3 text-[#f0f0fA] text-sm">
     Master neural networks, CNNs, RNNs, and transformers powering modern AI systems.
+    Design deep learning models that power cutting-edge intelligent applications.
   </p>
 
-  <a href="course.php"
-    class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
-  bg-clip-text text-transparent hover:underline">
-    Explore more →
-  </a>
+  <span class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
+        bg-clip-text text-transparent
+            hover:underline">
+          Explore more →
+</span> 
 </div>
+</a>
 
 
+<a href="course.php" class="block">
 <div class="relative rounded-2xl p-6
   bg-white/5 backdrop-blur-xl
   border border-cyan-400/30
@@ -508,16 +520,19 @@
   </h3>
 
   <p class="mt-3 text-[#f0f0fA] text-sm">
-    Build chatbots, sentiment analyzers, and text-based AI using NLP techniques.
+    Build chatbots, sentiment analyzers, text-based AI using NLP techniques and enhance customer experiences
   </p>
 
-  <a href="course.php"
-    class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
-  bg-clip-text text-transparent hover:underline">
-    Explore more →
-  </a>
+  <span class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
+        bg-clip-text text-transparent
+            hover:underline">
+          Explore more →
+</span> 
 </div>
+</a>
 
+
+<a href="course.php" class="block">
 <div class="relative rounded-2xl p-6
   bg-white/5 backdrop-blur-xl
   border border-cyan-400/30
@@ -531,16 +546,20 @@
   </h3>
 
   <p class="mt-3 text-[#f0f0fA] text-sm">
-    Teach machines to see—object detection, face recognition, and image analysis.
+    Teach machines to see—object detection, face recognition, image analysis and develop computer vision applications for autonomous systems and smart surveillance.
   </p>
 
-  <a href="course.php"
-    class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
-  bg-clip-text text-transparent hover:underline">
-    Explore more →
-  </a>
+   <span class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
+        bg-clip-text text-transparent
+            hover:underline">
+          Explore more →
+</span>
 </div>
+</a>
 
+
+
+<a href="course.php" class="block">
 <div class="relative rounded-2xl p-6
   bg-white/5 backdrop-blur-xl
   border border-cyan-400/30
@@ -554,16 +573,19 @@
   </h3>
 
   <p class="mt-3 text-[#f0f0fA] text-sm">
-    Learn prompt engineering, text & image generation, and large language models.
+    Learn prompt engineering, text & image generation, large language models, create AI-driven content, virtual assistants, and creative tools using cutting-edge generative technologies.
   </p>
 
-  <a href="course.php"
-    class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
-  bg-clip-text text-transparent hover:underline">
-    Explore more →
-  </a>
+  <span class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
+        bg-clip-text text-transparent
+            hover:underline">
+          Explore more →
+</span>
 </div>
+</a>
 
+
+<a href="course.php" class="block">
 <div class="relative rounded-2xl p-6
   bg-white/5 backdrop-blur-xl
   border border-cyan-400/30
@@ -577,16 +599,16 @@
   </h3>
 
   <p class="mt-3 text-[#f0f0fA] text-sm">
-    Understand fairness, bias mitigation, transparency, and ethical AI deployment.
+    Understand fairness, bias mitigation, transparency, ethical AI deployment and ensure responsible AI practices that protect user privacy.
   </p>
 
-  <a href="course.php"
-    class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
-  bg-clip-text text-transparent hover:underline">
-    Explore more →
-  </a>
+  <span class="inline-block mt-6 text-sm bg-gradient-to-r from-[#f0f0fA] via-[#f0f0fA] to-neon
+        bg-clip-text text-transparent
+            hover:underline">
+          Explore more →
+</span>
 </div>
-
+</a>
 
 
      </div>
@@ -657,6 +679,7 @@
 </footer>
 
 
+
 <section class="relative flex items-center justify-center
   bg-gradient-to-b from-[#041C2C] via-[#041C2C] to-[#010308]">
 
@@ -681,33 +704,58 @@
       <h2 class="text-2xl font-bold text-cyan-400 mb-6 text-center">
         Schedule a call
       </h2>
+      <p id="formError" class="text-red-400 text-sm text-center hidden"></p>
 
-      <!-- Form -->
-       <!-- Form -->
-      <form action="scheduleacall.php" method="post" class="space-y-4">
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <input type="text" placeholder="First Name" name="firstname" id="firstname" class="input-style">
-          <input type="text" placeholder="Last Name" name="lastname" id="lastname" class="input-style">
-        </div>
+      
+<form id="contactForm" class="space-y-4">
 
-        <input type="email" placeholder="Email" name="email" id="email" class="input-style">
-        <input type="tel" placeholder="Phone Number" name="phoneno" id="phoneno" class="input-style">
+  <p id="formError" class="text-red-400 text-sm text-center hidden"></p>
+  
 
-        <textarea rows="4" placeholder="Your Requirement" name="requirement" id="requirement"
-          class="input-style resize-none"></textarea>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div>
+      <label for="firstname" class="text-cyan-300 text-xs ml-1">First Name</label>
+      <input type="text" name="firstname" id="firstname" placeholder="Enter first name" class="input-style">
+      <p id="firstnameError" class="text-red-400 text-xs mt-1 hidden"></p>
+    </div>
+    <div>
+      <label for="lastname" class="text-cyan-300 text-xs ml-1">Last Name</label>
+      <input type="text" name="lastname" id="lastname" placeholder="Enter last name" class="input-style">
+      <p id="lastnameError" class="text-red-400 text-xs mt-1 hidden"></p>
+    </div>
+  </div>
 
-        <button type="submit"
-          class="w-full py-2 rounded-lg bg-gradient-to-r from-cyan-400 to-purple-500
-                 text-black font-semibold hover:opacity-90">
-          Submit
-        </button>
+  <div>
+    <label for="email" class="text-cyan-300 text-xs ml-1">Email</label>
+    <input type="email" name="email" id="email" placeholder="Enter email" class="input-style">
+    <p id="emailError" class="text-red-400 text-xs mt-1 hidden"></p>
+  </div>
 
-      </form>
+  <div>
+    <label for="phoneno" class="text-cyan-300 text-xs ml-1">Phone Number</label>
+    <input type="tel" name="phoneno" id="phoneno" placeholder="+91 " class="input-style">
+    <p id="phoneError" class="text-red-400 text-xs mt-1 hidden"></p>
+  </div>
+
+  <div>
+    <label for="requirement" class="text-cyan-300 text-xs ml-1">Your Requirement</label>
+    <textarea rows="4" name="requirement" id="requirement" placeholder="Tell us what you need" class="input-style resize-none"></textarea>
+    <p id="requirementError" class="text-red-400 text-xs mt-1 hidden"></p>
+  </div>
+
+  <button type="submit" class="w-full py-2 rounded-lg bg-gradient-to-r from-cyan-400 to-purple-500 text-black font-semibold hover:opacity-90">
+    Submit
+  </button>
+ <p id="formSuccess" class="text-green-400 text-sm text-center hidden"></p>
+</form>
+
     </div>
   </div>
 
 </section>
+
+
 
 
 <script>
@@ -725,7 +773,64 @@
   });
 </script>
 
- 
+<script>
+  document.getElementById("contactForm").addEventListener("submit", async function(e){
+    e.preventDefault();
+    const form = e.target;
+    const formData = new FormData(form);
+
+    const successBox = document.getElementById("formSuccess");
+    const formError = document.getElementById("formError");
+    const emailError = document.getElementById("emailError");
+    const phoneError = document.getElementById("phoneError");
+
+    // clear previous messages
+    emailError.classList.add("hidden");
+    phoneError.classList.add("hidden");
+    successBox.classList.add("hidden");
+    formError.classList.add("hidden");
+
+    try {
+        const response = await fetch("scheduleacall.php", {
+            method: "POST",
+            body: formData
+        });
+
+        const result = await response.json();
+
+        if(result.status === "success"){
+            successBox.textContent = result.message;
+            successBox.classList.remove("hidden");
+            form.reset();
+            return;
+        }
+
+        if(result.status === "field_error"){
+            if(result.field === "email"){
+                emailError.textContent = result.message;
+                emailError.classList.remove("hidden");
+            }
+            if(result.field === "phoneno"){
+                phoneError.textContent = result.message;
+                phoneError.classList.remove("hidden");
+            }
+            return;
+        }
+
+        if(result.status === "error"){
+            formError.textContent = result.message;
+            formError.classList.remove("hidden");
+        }
+
+    } catch(err){
+        console.error("Form submission error:", err);
+        formError.textContent = "Server error. Check console.";
+        formError.classList.remove("hidden");
+    }
+});
+</script>
+
+
 </body>
 
 
